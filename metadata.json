@@ -1,0 +1,8 @@
+{
+  "name": "Transcriptor EVALIS",
+  "description": "A stealth recording and transcription tool for Google Meets using Chrome Tab Audio capture and Gemini 2.5 Flash for Chilean Spanish diarization.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
